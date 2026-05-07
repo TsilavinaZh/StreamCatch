@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Gothic/Fraktur font + Outfit for general UI -->
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <h1 class="main-title">StreamCatch</h1>
+                <div class="header-actions">
+                    <select id="lang-select" class="lang-minimal">
+                        <option value="fr">FR</option>
+                        <option value="en">EN</option>
+                        <option value="es">ES</option>
+                        <option value="de">DE</option>
+                        <option value="it">IT</option>
+                        <option value="pt">PT</option>
+                        <option value="ru">RU</option>
+                        <option value="zh">ZH</option>
+                        <option value="ja">JA</option>
+                    </select>
+                </div>
+            </div>
+            <div class="header-bottom">
+                <a href="https://StreamCatch.tendry.mg/" target="_blank" class="official-link">PAGE OFFICIELLE</a>
+                <button id="about-trigger" class="official-link">À PROPOS</button>
+            </div>
+        </header>
+        
+        <div class="card">
+            <div class="status-header">
+                <div class="status-info">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-power"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                    <span id="status-text">SYSTEM READY</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="power-switch" checked>
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            
+            <p class="instruction">
+                Survolez une vidéo pour activer le module de téléchargement.
+            </p>
+        </div>
+
+        <div class="free-badge">100% GRATUIT</div>
+
+        <!-- Modal À Propos -->
+        <div id="about-modal" class="modal">
+            <div class="modal-content">
+                <button id="close-modal">&times;</button>
+                
+                <div class="app-details">
+                    <h2 class="title-gothic-small">StreamCatch</h2>
+                    <p id="app-desc" class="app-desc"></p>
+                </div>
+
+                <div class="dev-profile">
+                    <img src="https://tendry.mg/tendry.png" alt="Tendry" class="dev-img">
+                    <h3>TENDRY</h3>
+                    <p class="role">AI Software Engineer / Développeur Fullstack</p>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                            <a href="https://tendry.mg/" target="_blank">tendry.mg</a>
+                        </div>
+                        <div class="info-item">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <span>contact@tendry.mg</span>
+                        </div>
+                        <div class="info-item">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span>+261 38 39 221 49</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
